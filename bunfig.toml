@@ -1,0 +1,3 @@
+[fmt]
+# renovate.json5 is distributed by Terraform.
+ignorePatterns = ["renovate.json5"]
